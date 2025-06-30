@@ -1,4 +1,4 @@
-## 👥 Contributors
+# 👥 Contributors
 
 | 이름   | 역할                            |
 |--------|---------------------------------|
@@ -7,10 +7,13 @@
 | 차인   | Designer, Service Creative Director |
 | 이재찬 | Product Planner                 |
 
+</br>
+</br>
 
 # 🔧 기술 문서
 ### [2025 Us:Code 해커톤 DID 팀 기술문서](https://github.com/hyunbin1/Us-Code2025-DID-BE/wiki/dev)
 
+</br></br>
 # 🚀 서비스 소개
 ![1](https://github.com/user-attachments/assets/f15d4162-660b-4304-8b46-463f5ccbd922)
 ![2](https://github.com/user-attachments/assets/9847e7fa-3d06-4f4c-abc5-97ea1e0eaaee)
